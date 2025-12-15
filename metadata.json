@@ -1,0 +1,5 @@
+{
+  "name": "商城用户端",
+  "description": "A modern consumer-facing e-commerce application supporting single items, bundles, and packages.",
+  "requestFramePermissions": []
+}
